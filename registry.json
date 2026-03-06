@@ -1,0 +1,18 @@
+{
+    "extensions": [
+        {
+            "id": "org.roshi.tools.timer",
+            "name": "Tool Timer",
+            "description": "Un outil simple pour mesurer le temps d'ex\u00e9cution.",
+            "author": "RoshiTeam",
+            "repository": "https://github.com/BazinFla/roshi-timer",
+            "category": "utility",
+            "latest_version": "1.0.0",
+            "tag": "v1.0.0",
+            "download_url": "https://github.com/BazinFla/roshi-timer/archive/refs/tags/v1.0.0.zip",
+            "manifest_url": "https://raw.githubusercontent.com/BazinFla/roshi-timer/v1.0.0/manifest.yaml",
+            "stars": 0,
+            "last_update": "2026-02-20T21:51:47Z"
+        }
+    ]
+}
